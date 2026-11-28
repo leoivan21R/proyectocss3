@@ -1,0 +1,83 @@
+.page2footer {
+  background-color: $gold;
+  color: $black;
+  display: block;
+  padding: 48px 32px;
+
+  @include breakpoint(tablet) {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 56px 40px;
+  }
+
+  @include breakpoint(desktop) {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding: 80px 165px;
+  }
+
+  &__ftitle {
+    font-size: 25px;
+    font-weight: 900;
+    line-height: 25px;
+    margin: 0;
+
+    @include breakpoint(tablet) {
+      font-size: 22px;
+      line-height: 22px;
+      margin-right: 65px;
+      flex-shrink: 0;
+    }
+
+    @include breakpoint(desktop) {
+      font-size: 28px;
+      line-height: 26px;
+      margin-right: 140px;
+      flex-shrink: 0;
+    }
+  }
+
+  &__fsubtitle {
+    margin-top: 38px;
+    margin-bottom: 38px;
+    font-family: $secondary-font;
+    font-size: 18px;
+
+    @include breakpoint(tablet) {
+      font-family: $secondary-font;
+      font-weight: 300;
+      margin-top: 0 !important;
+      margin-bottom: 0;
+      font-size: 16px;
+      line-height: 26px;
+      max-width: 281px;
+    }
+
+    @include breakpoint(desktop) {
+      font-weight: 300;
+      margin-top: 0 !important;
+      margin-bottom: 0;
+      font-size: 18px;
+      line-height: 28px;
+      max-width: 430px;
+    }
+  }
+
+  &__socmedia {
+    @include breakpoint(tablet) {
+      margin-left: auto;
+    }
+
+    @include breakpoint(desktop) {
+      margin-left: auto;
+    }
+
+    &-icons {
+      display: block;
+      width: 100px;
+      height: auto;
+    }
+  }
+}

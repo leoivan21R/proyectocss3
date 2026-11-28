@@ -1,0 +1,75 @@
+.footer {
+  margin-top: 120px;
+  padding: 48px 32px;
+  background-color: $black;
+  color: $white;
+
+  // LAYOUT TABLET
+  @include breakpoint(tablet) {
+    padding: 56px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+
+  // LAYOUT DESKTOP
+  @include breakpoint(desktop) {
+    margin-top: 180px;
+    padding: 80px 165px; // Alineado con los bordes del hero y la galería
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+  }
+
+  &__ftitle {
+    display: inline-block;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 0.95;
+    text-transform: uppercase;
+    margin-bottom: 38px;
+
+    @include breakpoint(tablet) {
+      margin-bottom: 0;
+      flex-shrink: 0;
+    }
+
+    @include breakpoint(desktop) {
+      font-size: 28px;
+      margin-right: 140px; // Separación exacta entre el logo y el párrafo central
+    }
+  }
+
+  &__fsubtitle {
+    margin-right: 10px;
+    font-family: $secondary-font;
+    font-size: 16px;
+    color: $white;
+    font-weight: 100;
+    margin-bottom: 38px;
+
+    @include breakpoint(tablet) {
+      margin: 0;
+      max-width: 281px;
+      line-height: 1.62;
+    }
+
+    @include breakpoint(desktop) {
+      font-size: 18px;
+      line-height: 28px;
+      max-width: 430px; // Fuerza exactamente las 3 líneas de texto de la captura
+    }
+  }
+
+  &__socmedia {
+    @include breakpoint(desktop) {
+      margin-left: auto; // Empuja el bloque de iconos al extremo derecho del contenedor
+    }
+  }
+
+  &__socmedia-icons {
+    display: block;
+    width: 100px;
+    height: auto;
+  }
+}
