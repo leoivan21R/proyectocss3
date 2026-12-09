@@ -1,0 +1,107 @@
+.locationinfo {
+  background-color: $black;
+  color: white;
+  display: block;
+  padding: 48px 16px;
+
+  @include breakpoint(tablet) {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 88px 40px 80px;
+    gap: 68px;
+  }
+
+  @include breakpoint(desktop) {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 104px 165px 128px;
+    gap: 120px;
+  }
+
+  &__title {
+    font-size: 50px;
+    font-weight: 900;
+    margin-bottom: 40px;
+
+    @include breakpoint(tablet) {
+      font-size: 55px;
+      line-height: 50px;
+      margin-bottom: 0;
+      max-width: 223px;
+      flex-shrink: 0;
+    }
+
+    @include breakpoint(desktop) {
+      font-size: 70px;
+      line-height: 70px;
+      margin-bottom: 0;
+      max-width: 350px;
+      flex-shrink: 0;
+    }
+  }
+
+  &__add {
+    display: block;
+
+    @include breakpoint(tablet) {
+      display: flex;
+      flex-direction: column;
+      max-width: 398px;
+    }
+
+    @include breakpoint(desktop) {
+      display: flex;
+      flex-direction: column;
+      max-width: 540px;
+    }
+
+    &-subtitle {
+      font-size: 32px;
+      font-weight: 900;
+      color: $gold;
+      margin-bottom: 25px;
+
+      @include breakpoint(tablet) {
+        margin-bottom: 20px;
+      }
+
+      @include breakpoint(desktop) {
+        font-size: 36px;
+        line-height: 36px;
+        margin-bottom: 24px;
+      }
+    }
+
+    &-address {
+      font-size: 18px;
+      font-weight: 100;
+      font-family: $secondary-font;
+      margin-bottom: 20px;
+
+      @include breakpoint(desktop) {
+        font-size: 22px;
+        line-height: 32px;
+        margin-bottom: 32px;
+      }
+    }
+
+    &-info {
+      font-size: 18px;
+      font-weight: 100;
+      font-family: $secondary-font;
+      margin-right: 10px;
+
+      @include breakpoint(tablet) {
+        margin-right: 0;
+      }
+
+      @include breakpoint(desktop) {
+        font-size: 22px;
+        line-height: 32px;
+        margin-right: 0;
+      }
+    }
+  }
+}

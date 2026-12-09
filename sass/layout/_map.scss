@@ -1,0 +1,93 @@
+.map {
+  position: relative;
+  width: 100%;
+
+  &__img {
+    display: block;
+    width: 100%;
+    height: auto;
+
+    @include breakpoint(desktop) {
+      height: 600px; // Limita la altura del mapa para que no ocupe toda la pantalla
+      object-fit: cover; // Recorta arriba/abajo proporcionalmente sin deformar las calles
+      object-position: center;
+    }
+  }
+
+  &__backbtn {
+    display: inline-flex;
+    margin-left: 0px;
+    align-items: stretch;
+    height: 72px;
+    text-decoration: none;
+    cursor: pointer;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 10;
+
+    @include breakpoint(tablet) {
+      margin-left: 30px;
+    }
+
+    @include breakpoint(desktop) {
+      margin-left: 0;
+      left: 156px; // Alinea el botón con el margen izquierdo del título OUR LOCATION (puedes usar 11% si prefieres fluido)
+    }
+
+    &-arrow {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 56px;
+      background-color: $gold;
+      transition: background-color 0.3s ease;
+    }
+
+    &-text {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 32px;
+      background-color: $black;
+      color: $white;
+      font-weight: 500;
+      font-size: 18px;
+      letter-spacing: 3.636px;
+      text-transform: uppercase;
+      transition: background-color 0.3s ease;
+    }
+
+    &:hover {
+      .map__backbtn-arrow {
+        background-color: $black;
+      }
+
+      .map__backbtn-text {
+        background-color: $gold;
+      }
+    }
+  }
+
+  &__pointer {
+    position: absolute;
+    top: 48%;
+    left: 48%;
+    transform: translate(-35%, -195%);
+    width: 66px;
+    height: auto;
+    z-index: 5;
+
+    @include breakpoint(tablet) {
+      top: 48%;
+      left: 48%;
+      transform: translate(-25%, -25%);
+    }
+
+    @include breakpoint(desktop) {
+      top: 60%;
+      left: 50%;
+      transform: translate(-50%, -100%);
+    }
+  }
+}
