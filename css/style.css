@@ -491,22 +491,23 @@
 .map {
   position: relative;
   width: 100%;
+  height: 550px;
+  overflow: hidden;
+}
+@media (max-width: 20000px) and (min-width: 1024px) {
+  .map {
+    height: 600px;
+  }
 }
 .map__img {
   display: block;
   width: 100%;
-  height: auto;
-}
-@media (max-width: 20000px) and (min-width: 1024px) {
-  .map__img {
-    height: 600px;
-    object-fit: cover;
-    object-position: center;
-  }
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
 }
 .map__backbtn {
   display: inline-flex;
-  margin-left: 0px;
   align-items: stretch;
   height: 72px;
   text-decoration: none;
@@ -518,13 +519,12 @@
 }
 @media (max-width: 1023px) and (min-width: 768px) {
   .map__backbtn {
-    margin-left: 30px;
+    left: 39px;
   }
 }
 @media (max-width: 20000px) and (min-width: 1024px) {
   .map__backbtn {
-    margin-left: 0;
-    left: 156px;
+    left: 11%;
   }
 }
 .map__backbtn-arrow {
@@ -556,25 +556,17 @@
 }
 .map__pointer {
   position: absolute;
-  top: 48%;
-  left: 48%;
-  transform: translate(-35%, -195%);
+  top: 56%;
+  left: 50%;
+  transform: translate(-50%, -100%);
   width: 66px;
   height: auto;
   z-index: 5;
-}
-@media (max-width: 1023px) and (min-width: 768px) {
-  .map__pointer {
-    top: 48%;
-    left: 48%;
-    transform: translate(-25%, -25%);
-  }
+  pointer-events: none;
 }
 @media (max-width: 20000px) and (min-width: 1024px) {
   .map__pointer {
-    top: 60%;
-    left: 50%;
-    transform: translate(-50%, -100%);
+    width: 56px;
   }
 }
 
